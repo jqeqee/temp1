@@ -1,0 +1,4 @@
+aiohttp>=3.9
+orjson>=3.10
+python-dotenv>=1.0
+uvloop>=0.19; sys_platform != "win32"
